@@ -92,8 +92,7 @@ export function Hero() {
           transition={{ duration: 0.5, delay: 0.65 }}
           className="mt-2 max-w-xl text-balance text-lg text-ink-muted sm:text-xl"
         >
-          Aspiring software engineer who loves building useful applications and
-          learning something new with every project.
+          Computer science student at UC Irvine interested in software engineering and machine learning.
           <span
             aria-hidden
             className="ml-1 inline-block h-[1.1em] w-[0.55ch] translate-y-[0.15em] animate-pulse bg-accent align-middle"

@@ -33,7 +33,7 @@ export const projects: Project[] = [
     title: 'Overlap',
     description:
       'Helps college students meet people who are free between classes at the same time they are, live for UC Irvine, UC Riverside, and UC Merced. FastAPI and PostgreSQL backend that matches overlapping gaps in class schedules, with mutual-wave contact sharing and block, report, and admin moderation tools.',
-    tags: ['Python', 'FastAPI', 'PostgreSQL', 'TypeScript', 'React'],
+    tags: ['Python', 'FastAPI', 'PostgreSQL', 'TypeScript', 'React', 'AWS S3'],
     demoUrl: 'https://overlap.christianhong.dev/',
     repoUrl: 'https://github.com/christianh-9/overlap',
   },

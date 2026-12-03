@@ -31,7 +31,7 @@ export function Resume() {
         </Reveal>
       </div>
 
-      <Reveal delay={0.2} className="mt-16">
+      <Reveal delay={0.2} className="mt-16 hidden sm:block">
         <h3 className="font-mono text-sm uppercase tracking-wider text-ink-faint">Preview</h3>
         <div className="mt-4 overflow-hidden rounded-lg border border-border">
           <iframe

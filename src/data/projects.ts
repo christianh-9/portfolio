@@ -16,7 +16,7 @@ export const projects: Project[] = [
     description:
       'AI resume reviewer that scores a PDF against a job posting and lists the fixes to make first. Profiled and optimized the FastAPI backend cutting median analysis time from 3.7s to 1.9s with parallel Gemini calls and a Redis cache.',
     tags: ['Python', 'FastAPI', 'Redis', 'Gemini', 'TypeScript', 'React'],
-    demoUrl: 'https://scanlycv.vercel.app/demo',
+    demoUrl: 'https://scanly.christianhong.dev/demo',
     repoUrl: 'https://github.com/christianh-9/scanly',
   },
   {
@@ -25,17 +25,17 @@ export const projects: Project[] = [
     description:
        'Mobile-first workout tracker with weekly streaks and a GitHub-style heatmap of the past year. Async FastAPI and PostgreSQL backend with JWT and Google sign-in, and a typed React client generated from the OpenAPI schema.',
     tags: ['Python', 'FastAPI', 'PostgreSQL', 'TypeScript', 'React'],
-    demoUrl: 'https://commit-gyu0.onrender.com/',
+    demoUrl: 'https://commit.christianhong.dev/',
     repoUrl: 'https://github.com/christianh-9/commit'
   },
   {
-    id: 'overlap',
+     id: 'overlap',
     title: 'Overlap',
     description:
-      'Coming Soon',
-    tags: [],
-    demoUrl: '',
-    repoUrl: '',
+      'Helps college students meet people who are free between classes at the same time they are, live for UC Irvine, UC Riverside, and UC Merced. FastAPI and PostgreSQL backend that matches overlapping gaps in class schedules, with mutual-wave contact sharing and block, report, and admin moderation tools.',
+    tags: ['Python', 'FastAPI', 'PostgreSQL', 'TypeScript', 'React'],
+    demoUrl: 'https://overlap.christianhong.dev/',
+    repoUrl: 'https://github.com/christianh-9/overlap',
   },
   {
     id: 'jobfold',

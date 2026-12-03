@@ -12,11 +12,11 @@ export const experience: ResumeEntry[] = [
     id: "4",
     range: "Nov. 2026 - Present",
     title: "FIP Lead Developer",
-    org: "FUSION At UCI",
+    org: "FUSION at UCI",
   },
   {
     id: "1",
-    range: "Jul. 2026 - Sept. 2026",
+    range: "Jul. 2026 - Sep. 2026",
     title: "IT Intern",
     org: "AmWest Funding Corp.",
   },

@@ -50,7 +50,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
             className="inline-flex items-center gap-1.5 font-mono text-xs text-ink-muted transition-colors hover:text-accent"
           >
             <ExternalLink size={14} aria-hidden />
-            Demo
+            Live site
           </a>
         )}
         {project.repoUrl && (

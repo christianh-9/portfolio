@@ -7,6 +7,13 @@ export interface ResumeEntry {
 }
 
 export const experience: ResumeEntry[] = [
+
+    {
+    id: "4",
+    range: "Nov. 2026 - Present",
+    title: "FIP Lead Developer",
+    org: "FUSION At UCI",
+  },
   {
     id: "1",
     range: "Jul. 2026 - Sept. 2026",

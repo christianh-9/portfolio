@@ -13,3 +13,4 @@ React, TypeScript, Vite, Tailwind CSS, and Framer Motion. Hosted on Vercel.
 ```sh
 npm install
 npm run dev
+```

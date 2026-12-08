@@ -37,14 +37,6 @@ export const projects: Project[] = [
     demoUrl: 'https://overlap.christianhong.dev/',
     repoUrl: 'https://github.com/christianh-9/overlap',
   },
-  {
-    id: 'jobfold',
-    title: 'JobFold',
-    description:
-      'Coming Soon',
-    tags: [],
-    repoUrl: '',
-  },
 ]
 
 export const allTags = Array.from(new Set(projects.flatMap((project) => project.tags))).sort()
